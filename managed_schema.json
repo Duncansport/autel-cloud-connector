@@ -1,0 +1,16 @@
+{
+  "type": "object",
+  "properties": {
+    "autelEmail": {
+      "title": "Autel Cloud login email / Autel ID",
+      "description": "Shop's Autel Cloud account used for automatic sign-in on every computer.",
+      "type": "string"
+    },
+    "autelPassword": {
+      "title": "Autel Cloud password",
+      "description": "Password for the Autel Cloud account above.",
+      "type": "string",
+      "sensitiveValue": true
+    }
+  }
+}
